@@ -1,0 +1,19 @@
+# CastMyPhone
+
+> A free Mac app that shows the screen of an iPhone, iPad or Android phone in a window on the Mac over a USB cable, records it as MP4 and takes screenshots.
+
+- Status: coming soon to the Mac App Store
+- Requires: macOS 14 or later, Apple silicon or Intel
+- Languages: Arabic and English
+- No account, and no app to install on the phone. Android phones need USB debugging turned on
+- Does not carry sound, work over Wi-Fi, or control the phone from the Mac
+- Collects no data
+- Contact: tymytech@gmail.com
+
+## Pages
+
+- [Product page](https://m55med.github.io/castmyphone-support/en/): features, details and common questions
+- [Guide](https://m55med.github.io/castmyphone-support/en/guide.html): ways to show a phone screen on a Mac, compared
+- [Support](https://m55med.github.io/castmyphone-support/en/support.html): setup and fixing problems
+- [Privacy policy](https://m55med.github.io/castmyphone-support/en/privacy.html)
+- [Arabic product page](https://m55med.github.io/castmyphone-support/)
